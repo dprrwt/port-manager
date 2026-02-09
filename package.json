@@ -1,0 +1,46 @@
+{
+  "name": "@dprrwt/ports",
+  "version": "1.0.0",
+  "description": "Beautiful port manager CLI — see what's running, kill by port, scan ranges, find free ports. Cross-platform.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ports": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "port",
+    "ports",
+    "kill",
+    "process",
+    "netstat",
+    "lsof",
+    "cli",
+    "developer-tools",
+    "network"
+  ],
+  "author": "Deepankar Rawat <dprrwt@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dprrwt/port-manager"
+  },
+  "homepage": "https://github.com/dprrwt/port-manager#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}
